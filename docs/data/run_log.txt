@@ -1,31 +1,35 @@
-[12:41:38] [universe] _universe_naver_api: KOSPI+KOSDAQ 상위 300 / 수집 946 종목
-[12:41:46] [prices] 300/300 종목, 300 거래일
-[12:41:47] [etf] 업종·테마 ETF 80개
-[12:41:49] [prices] 80/80 종목, 300 거래일
-[12:41:49] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:124: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
-[12:41:49]   start = str((last_day - pd.Timedelta(days=60)).date())
-[12:41:52] [flow] 50/300 처리, 성공 50
-[12:41:54] [flow] 100/300 처리, 성공 100
-[12:41:56] [flow] 150/300 처리, 성공 150
-[12:41:58] [flow] 200/300 처리, 성공 200
-[12:42:00] [flow] 250/300 처리, 성공 250
-[12:42:02] [flow] 300/300 처리, 성공 300
-[12:42:02] [flow] 300/300 종목
-[12:42:03] [내 보유] 2종목, 평가 1,999,299원 (-0.04%), 실현 0원
-[12:42:03] 신규 추천 없음 (슬롯 None, 이미 추천함: -)
-[12:42:03] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
-[12:42:03] [점검] 아시아나항공: 경고 ['20일선 이탈 (20일선 8,342원)', '하락장 조건 미달(KOSPI 대비 강도 부족) — 다음 화요일 편출 대상']
-[12:42:03] [점검] JYP Ent.: 정상 []
-[12:42:05] KRX 로그인 시도...
-[12:42:05]   로그인 ID: minchaa
-[12:42:07] KRX 로그인 완료.
-[12:42:07]   로그인 시간: 2026-12-02 12:42:07
-[12:42:07]   만료 시간: 2026-12-02 13:42:07
-[12:42:10] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance')
-[12:42:10] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy')
-[12:42:12] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/50200011/')
-[12:42:12] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/30100041/')
-[12:42:16] [market] 키워드 상위: [('AI', 12), ('버핏', 6), ('공급', 6), ('지원', 5), ('수출', 4)] · 종목 언급: [('현대차', 3), ('우리금융지주', 3), ('GS건설', 2), ('파마리서치', 2), ('크래프톤', 2)] · 추천: None
-[12:42:16] [market] 지표 9개, 수급 있음, 뉴스 10건 · 외국인 2주 순매수 +3.1조(4일 연속 순매수) · 기관 -8,001억 · KOSPI 2주 +5.1% · 원/달러 1,327원(-0.4%) · 美 반도체지수 +2.4% · 美 10년물 5.05%(-0.01%p) · VIX 19.3
-[12:42:16] [prices] 7/7 종목, 100 거래일
-[12:42:16] [성과] 누적 0.0001, KOSPI 0.0369, 기준일 2026-12-02
+[17:22:05] [sector] _sectors_fdr: 2771 종목, 158 업종
+[17:22:09] [universe] _universe_naver_api: KOSPI+KOSDAQ 상위 300 / 수집 950 종목
+[17:22:18] [prices] 301/301 종목, 300 거래일
+[17:22:19] [etf] 업종·테마 ETF 80개
+[17:22:21] [prices] 80/80 종목, 300 거래일
+[17:22:21] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:124: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+[17:22:21]   start = str((last_day - pd.Timedelta(days=60)).date())
+[17:22:24] [flow] 50/301 처리, 성공 50
+[17:22:26] [flow] 100/301 처리, 성공 100
+[17:22:29] [flow] 150/301 처리, 성공 150
+[17:22:31] [flow] 200/301 처리, 성공 200
+[17:22:33] [flow] 250/301 처리, 성공 250
+[17:22:35] [flow] 300/301 처리, 성공 300
+[17:22:35] [flow] 301/301 종목
+[17:22:35] [내 보유] 2종목, 평가 2,001,149원 (+0.06%), 실현 0원
+[17:22:35] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:538: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+[17:22:35]   nxt = pd.bdate_range(last_day + pd.Timedelta(days=1), periods=1)[0]
+[17:22:36] KRX 로그인 시도...
+[17:22:36]   로그인 ID: minchaa
+[17:22:38] KRX 로그인 완료.
+[17:22:38]   로그인 시간: 2026-12-03 17:22:38
+[17:22:38]   만료 시간: 2026-12-03 18:22:38
+[17:22:45] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
+[17:22:45] [추천] 2026-12-03 시장필터 현금: JYP Ent.(HOLD), 와이지엔터테인먼트(BUY), PLUS 우주항공(BUY) / 매도: 아시아나항공
+[17:22:45] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
+[17:22:45] [점검] 아시아나항공: 정상 []
+[17:22:45] [점검] JYP Ent.: 정상 []
+[17:22:49] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance')
+[17:22:49] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy')
+[17:22:52] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/50200011/')
+[17:22:52] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/30100041/')
+[17:22:56] [market] 키워드 상위: [('AI', 14), ('예산', 6), ('지원', 6), ('탈환', 6), ('금리', 5)] · 종목 언급: [('SK', 4), ('SK하이닉스', 2), ('키움증권', 2), ('삼성전자', 2), ('두산밥캣', 1)] · 추천: None
+[17:22:56] [market] 지표 9개, 수급 있음, 뉴스 10건 · 외국인 2주 순매수 +4.4조(5일 연속 순매수) · 기관 -1,543억 · KOSPI 2주 +7.4% · 원/달러 1,322원(-0.6%) · 美 반도체지수 +2.2% · 美 10년물 5.08%(+0.02%p) · VIX 18.4
+[17:22:56] [prices] 8/8 종목, 101 거래일
+[17:22:56] [성과] 누적 0.0133, KOSPI 0.074, 기준일 2026-12-03

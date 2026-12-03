@@ -42,7 +42,7 @@
       "1w": -0.0335,
       "1m": null,
       "3m": null,
-      "now": -0.0485
+      "now": -0.0312
      }
     },
     {
@@ -72,7 +72,7 @@
       "1w": -0.0235,
       "1m": null,
       "3m": null,
-      "now": -0.0345
+      "now": -0.022
      }
     }
    ],
@@ -246,13 +246,13 @@
     "1w": -0.0285,
     "1m": null,
     "3m": null,
-    "now": -0.0415
+    "now": -0.0266
    },
    "kospi": {
     "1w": -0.0771,
     "1m": null,
     "3m": null,
-    "now": 0.0467
+    "now": 0.0841
    }
   },
   {
@@ -297,7 +297,7 @@
       "1w": -0.0376,
       "1m": null,
       "3m": null,
-      "now": 0.0376
+      "now": 0.0962
      }
     },
     {
@@ -327,7 +327,7 @@
       "1w": -0.1435,
       "1m": null,
       "3m": null,
-      "now": 0.0161
+      "now": 0.0919
      }
     }
    ],
@@ -509,13 +509,13 @@
     "1w": -0.0905,
     "1m": null,
     "3m": null,
-    "now": 0.0268
+    "now": 0.094
    },
    "kospi": {
     "1w": -0.0441,
     "1m": null,
     "3m": null,
-    "now": 0.081
+    "now": 0.1197
    }
   },
   {
@@ -563,7 +563,7 @@
       "1w": 0.1444,
       "1m": null,
       "3m": null,
-      "now": 0.0989
+      "now": 0.1156
      }
     },
     {
@@ -596,7 +596,7 @@
       "1w": 0.1755,
       "1m": null,
       "3m": null,
-      "now": 0.1178
+      "now": 0.1223
      }
     }
    ],
@@ -754,13 +754,13 @@
     "1w": 0.1599,
     "1m": null,
     "3m": null,
-    "now": 0.1084
+    "now": 0.119
    },
    "kospi": {
     "1w": 0.0699,
     "1m": null,
     "3m": null,
-    "now": 0.0917
+    "now": 0.1308
    }
   },
   {
@@ -808,7 +808,7 @@
       "1w": null,
       "1m": null,
       "3m": null,
-      "now": -0.0473
+      "now": -0.0434
      }
     },
     {
@@ -841,7 +841,7 @@
       "1w": null,
       "1m": null,
       "3m": null,
-      "now": -0.0417
+      "now": -0.0271
      }
     },
     {
@@ -861,7 +861,7 @@
       "1w": null,
       "1m": null,
       "3m": null,
-      "now": 0.0171
+      "now": 0.0647
      }
     }
    ],
@@ -1043,15 +1043,279 @@
     "1w": null,
     "1m": null,
     "3m": null,
-    "now": -0.024
+    "now": -0.0019
    },
    "kospi": {
     "1w": null,
     "1m": null,
     "3m": null,
-    "now": 0.0099
+    "now": 0.046
    }
+  },
+  {
+   "week": "2026-W49-thu",
+   "slot": "thu",
+   "signal_date": "2026-12-03",
+   "trade_date": "2026-12-04",
+   "strategy": "theme_flow_slow",
+   "strategy_label": "테마·수급 느린교체(60일선) + 테마 ETF 2개",
+   "mode": "bear",
+   "stopped": [],
+   "kospi_r63": -0.1927,
+   "market_ok": false,
+   "kospi_level": 5518.27,
+   "kospi_ma": 6576.29,
+   "market_ma": 120,
+   "picks": [
+    {
+     "type": "stock",
+     "code": "035900",
+     "name": "JYP Ent.",
+     "rank": 3,
+     "score": 0.623,
+     "action": "HOLD",
+     "exp_week": 0.0017,
+     "shares": 1,
+     "amount": 49550.0,
+     "sector": "오디오물 출판 및 원판 녹음업",
+     "sector_rank": 2,
+     "close": 49550.0,
+     "ret_21": 0.3108,
+     "ret_63": 0.2481,
+     "mom_12_1": -0.4299,
+     "near_high": 0.6394,
+     "tv_ratio": 2.46,
+     "tv_surge": 0.66,
+     "breakout": false,
+     "flow_streak": null,
+     "flow_f": -0.0161,
+     "flow_i": 0.0564,
+     "per": 10.19,
+     "pbr": 2.64,
+     "entry": null,
+     "ret": null
+    },
+    {
+     "type": "stock",
+     "code": "122870",
+     "name": "와이지엔터테인먼트",
+     "rank": 1,
+     "score": 0.669,
+     "action": "BUY",
+     "exp_week": 0.0017,
+     "shares": 7,
+     "amount": 351400.0,
+     "sector": "오디오물 출판 및 원판 녹음업",
+     "sector_rank": 2,
+     "close": 50200.0,
+     "ret_21": 0.2693,
+     "ret_63": 0.2244,
+     "mom_12_1": -0.3484,
+     "near_high": 0.6562,
+     "tv_ratio": 1.67,
+     "tv_surge": 0.79,
+     "breakout": false,
+     "flow_streak": null,
+     "flow_f": 0.0042,
+     "flow_i": 0.0666,
+     "per": 25.38,
+     "pbr": 1.82,
+     "entry": null,
+     "ret": null
+    },
+    {
+     "type": "etf",
+     "code": "421320",
+     "name": "PLUS 우주항공",
+     "rank": 1,
+     "action": "BUY",
+     "shares": 14,
+     "amount": 384160.0,
+     "close": 27440.0,
+     "ret_21": 0.2698,
+     "ret_63": 0.0493,
+     "near_high": 0.7081,
+     "entry": null,
+     "ret": null
+    }
+   ],
+   "sells": [
+    {
+     "code": "020560",
+     "name": "아시아나항공",
+     "type": "stock",
+     "rank": null,
+     "sector": "항공 여객 운송업"
+    }
+   ],
+   "top10": [
+    {
+     "code": "122870",
+     "name": "와이지엔터테인먼트",
+     "score": 0.669,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "010170",
+     "name": "대한광통신",
+     "score": 0.654,
+     "sector": "절연선 및 케이블 제조업"
+    },
+    {
+     "code": "035900",
+     "name": "JYP Ent.",
+     "score": 0.623,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "041510",
+     "name": "에스엠",
+     "score": 0.619,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "181710",
+     "name": "NHN",
+     "score": 0.581,
+     "sector": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "code": "293490",
+     "name": "카카오게임즈",
+     "score": 0.565,
+     "sector": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "code": "352820",
+     "name": "하이브",
+     "score": 0.548,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "022100",
+     "name": "포스코DX",
+     "score": 0.548,
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "code": "028050",
+     "name": "삼성E&A",
+     "score": 0.535,
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "code": "328130",
+     "name": "루닛",
+     "score": 0.523,
+     "sector": "소프트웨어 개발 및 공급업"
+    }
+   ],
+   "sectors": [
+    {
+     "sector": "절연선 및 케이블 제조업",
+     "rank": 1,
+     "ret_21": 0.1612674409144531,
+     "foreign_flow": 0.028,
+     "tilt": 0,
+     "n": 4
+    },
+    {
+     "sector": "오디오물 출판 및 원판 녹음업",
+     "rank": 2,
+     "ret_21": 0.3089099806389527,
+     "foreign_flow": -0.006,
+     "tilt": 0,
+     "n": 4
+    },
+    {
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+     "rank": 3,
+     "ret_21": 0.04814608892052791,
+     "foreign_flow": 0.028,
+     "tilt": 0,
+     "n": 4
+    },
+    {
+     "sector": "소프트웨어 개발 및 공급업",
+     "rank": 4,
+     "ret_21": 0.03540057087380899,
+     "foreign_flow": 0.0,
+     "tilt": 0,
+     "n": 12
+    },
+    {
+     "sector": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+     "rank": 5,
+     "ret_21": 0.12369791666666674,
+     "foreign_flow": 0.028,
+     "tilt": 0,
+     "n": 7
+    },
+    {
+     "sector": "자연과학 및 공학 연구개발업",
+     "rank": 6,
+     "ret_21": 0.1471631205673758,
+     "foreign_flow": -0.036,
+     "tilt": 0,
+     "n": 7
+    },
+    {
+     "sector": "건물 건설업",
+     "rank": 7,
+     "ret_21": 0.041009555791331476,
+     "foreign_flow": 0.042,
+     "tilt": 0,
+     "n": 4
+    },
+    {
+     "sector": "항공기,우주선 및 부품 제조업",
+     "rank": 8,
+     "ret_21": 0.044036697247706424,
+     "foreign_flow": -0.064,
+     "tilt": 0,
+     "n": 3
+    },
+    {
+     "sector": "의약품 제조업",
+     "rank": 9,
+     "ret_21": 0.10367454068241466,
+     "foreign_flow": -0.031,
+     "tilt": 0,
+     "n": 11
+    },
+    {
+     "sector": "통신 및 방송 장비 제조업",
+     "rank": 10,
+     "ret_21": 0.1008742434431742,
+     "foreign_flow": 0.014,
+     "tilt": 0,
+     "n": 5
+    },
+    {
+     "sector": "전자부품 제조업",
+     "rank": 11,
+     "ret_21": 0.016023556316001053,
+     "foreign_flow": -0.001,
+     "tilt": 0,
+     "n": 16
+    },
+    {
+     "sector": "기타 화학제품 제조업",
+     "rank": 12,
+     "ret_21": 0.0695975780846193,
+     "foreign_flow": -0.019,
+     "tilt": 0,
+     "n": 14
+    }
+   ],
+   "llm_used": false,
+   "equity": 2001149.0,
+   "round_trip": 0.0043,
+   "created_at": "2026-12-03 17:22",
+   "entry_date": null,
+   "avg": null,
+   "kospi": null
   }
  ],
- "updated_at": "2026-12-02 12:41"
+ "updated_at": "2026-12-03 17:22"
 }
