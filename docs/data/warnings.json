@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "items": [
   {
    "code": "020560",
@@ -8,9 +8,9 @@
    "sector": "항공 여객 운송업",
    "buy_date": "2026-11-19",
    "buy": 8721.0,
-   "last": 8690.0,
-   "ret": -0.0036,
-   "dd": -0.0114,
+   "last": 8480.0,
+   "ret": -0.0277,
+   "dd": -0.0353,
    "signals": [],
    "news": null,
    "level": "정상"
@@ -22,17 +22,17 @@
    "sector": "오디오물 출판 및 원판 녹음업",
    "buy_date": "2026-11-25",
    "buy": 44757.0,
-   "last": 48050.0,
-   "ret": 0.0736,
-   "dd": -0.0742,
+   "last": 47500.0,
+   "ret": 0.0613,
+   "dd": -0.0848,
    "signals": [],
    "news": null,
    "level": "정상"
   }
  ],
  "market_ok": false,
- "kospi": 5223.94,
- "kospi_ma": 6531.1,
+ "kospi": 5328.41,
+ "kospi_ma": 6504.29,
  "market_ma": 120,
  "news_checked": false,
  "history": [
