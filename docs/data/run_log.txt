@@ -1,31 +1,31 @@
-[23:40:50] [universe] _universe_naver_api: KOSPI+KOSDAQ 상위 300 / 수집 952 종목
-[23:41:00] [prices] 300/300 종목, 300 거래일
-[23:41:02] [etf] 업종·테마 ETF 80개
-[23:41:04] [prices] 80/80 종목, 300 거래일
-[23:41:04] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:124: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
-[23:41:04]   start = str((last_day - pd.Timedelta(days=60)).date())
-[23:41:08] [flow] 50/300 처리, 성공 50
-[23:41:10] [flow] 100/300 처리, 성공 100
-[23:41:13] [flow] 150/300 처리, 성공 150
-[23:41:16] [flow] 200/300 처리, 성공 200
-[23:41:18] [flow] 250/300 처리, 성공 250
-[23:41:21] [flow] 300/300 처리, 성공 300
-[23:41:21] [flow] 300/300 종목
-[23:41:21] [내 보유] 2종목, 평가 2,000,409원 (+0.02%), 실현 0원
-[23:41:21] 신규 추천 없음 (슬롯 None, 이미 추천함: -)
-[23:41:21] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
-[23:41:21] [점검] 아시아나항공: 경고 ['외국인 20일 순매도 우위 (-15.0%)', '하락장 조건 미달(KOSPI 대비 강도 부족) — 다음 화요일 편출 대상']
-[23:41:21] [점검] JYP Ent.: 경고 ['20일선 이탈 (20일선 47,905원)', '업종(오디오물 출판 및 원판 녹음업) 강도 16위로 하락', '하락장 조건 미달(KOSPI 대비 강도 부족) — 다음 화요일 편출 대상']
-[23:41:23] KRX 로그인 시도...
-[23:41:23]   로그인 ID: minchaa
-[23:41:25] KRX 로그인 완료.
-[23:41:25]   로그인 시간: 2026-12-22 23:41:25
-[23:41:25]   만료 시간: 2026-12-23 00:41:25
-[23:41:28] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance')
-[23:41:28] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy')
-[23:41:31] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/50200011/')
-[23:41:31] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/30100041/')
-[23:41:36] [market] 키워드 상위: [('AI', 13), ('지원', 8), ('금리', 8), ('반도체', 7), ('유상증자', 6)] · 종목 언급: [('현대차', 2), ('LG생활건강', 2), ('KT&G', 1), ('기업은행', 1), ('기아', 1)] · 추천: None
-[23:41:36] [market] 지표 9개, 수급 있음, 뉴스 10건 · 외국인 2주 순매수 -11.1조(10일 연속 순매도) · 기관 +2.7조 · KOSPI 2주 -2.9% · 원/달러 1,338원(+2.0%) · 美 반도체지수 +7.5% · 美 10년물 5.02%(+0.01%p) · VIX 17.5
-[23:41:37] [prices] 11/11 종목, 114 거래일
-[23:41:37] [성과] 누적 -0.058, KOSPI 0.0069, 기준일 2026-12-22
+[23:26:38] [universe] _universe_naver_api: KOSPI+KOSDAQ 상위 300 / 수집 954 종목
+[23:26:46] [prices] 300/300 종목, 300 거래일
+[23:26:48] [etf] 업종·테마 ETF 80개
+[23:26:50] [prices] 80/80 종목, 300 거래일
+[23:26:50] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:124: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+[23:26:50]   start = str((last_day - pd.Timedelta(days=60)).date())
+[23:26:53] [flow] 50/300 처리, 성공 50
+[23:26:55] [flow] 100/300 처리, 성공 100
+[23:26:57] [flow] 150/300 처리, 성공 150
+[23:26:59] [flow] 200/300 처리, 성공 200
+[23:27:01] [flow] 250/300 처리, 성공 250
+[23:27:04] [flow] 300/300 처리, 성공 300
+[23:27:04] [flow] 300/300 종목
+[23:27:04] [내 보유] 2종목, 평가 2,000,859원 (+0.04%), 실현 0원
+[23:27:04] 신규 추천 없음 (슬롯 None, 이미 추천함: -)
+[23:27:04] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
+[23:27:04] [점검] 아시아나항공: 경고 ['외국인 20일 순매도 우위 (-17.0%)', '하락장 조건 미달(KOSPI 대비 강도 부족) — 다음 화요일 편출 대상']
+[23:27:04] [점검] JYP Ent.: 경고 ['20일선 이탈 (20일선 47,985원)', '업종(오디오물 출판 및 원판 녹음업) 강도 11위로 하락', '하락장 조건 미달(KOSPI 대비 강도 부족) — 다음 화요일 편출 대상']
+[23:27:05] KRX 로그인 시도...
+[23:27:05]   로그인 ID: minchaa
+[23:27:07] KRX 로그인 완료.
+[23:27:07]   로그인 시간: 2026-12-23 23:27:07
+[23:27:07]   만료 시간: 2026-12-24 00:27:07
+[23:27:09] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance')
+[23:27:09] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy')
+[23:27:12] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/50200011/')
+[23:27:12] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/30100041/')
+[23:27:16] [market] 키워드 상위: [('이전', 14), ('공공기관', 12), ('AI', 11), ('반도체', 10), ('한은', 8)] · 종목 언급: [('삼성전자', 2), ('하나금융지주', 1), ('녹십자', 1), ('현대건설', 1), ('SK하이닉스', 1)] · 추천: None
+[23:27:16] [market] 지표 9개, 수급 있음, 뉴스 10건 · 외국인 2주 순매수 -10.1조 · 기관 +4.1조 · KOSPI 2주 -0.7% · 원/달러 1,339원(+1.7%) · 美 반도체지수 +9.7% · 美 10년물 5.03%(+0.09%p) · VIX 17.2
+[23:27:16] [prices] 11/11 종목, 115 거래일
+[23:27:16] [성과] 누적 -0.0537, KOSPI 0.0167, 기준일 2026-12-23
