@@ -1,3 +1,31 @@
-[00:29:27] 오늘은 휴장 — 성과만 갱신 (마지막 거래일 2026-12-29)
-[00:29:28] [prices] 13/13 종목, 120 거래일
-[00:29:28] [성과] 누적 -0.0497, KOSPI 0.0196, 기준일 2026-12-29
+[23:45:25] [universe] _universe_naver_api: KOSPI+KOSDAQ 상위 300 / 수집 951 종목
+[23:45:35] [prices] 300/300 종목, 300 거래일
+[23:45:37] [etf] 업종·테마 ETF 80개
+[23:45:39] [prices] 80/80 종목, 300 거래일
+[23:45:39] /home/runner/work/kr-weekly-picks/kr-weekly-picks/src/weekly.py:124: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+[23:45:39]   start = str((last_day - pd.Timedelta(days=60)).date())
+[23:45:42] [flow] 50/300 처리, 성공 50
+[23:45:45] [flow] 100/300 처리, 성공 100
+[23:45:48] [flow] 150/300 처리, 성공 150
+[23:45:50] [flow] 200/300 처리, 성공 200
+[23:45:53] [flow] 250/300 처리, 성공 250
+[23:45:55] [flow] 300/300 처리, 성공 300
+[23:45:55] [flow] 300/300 종목
+[23:45:56] [내 보유] 2종목, 평가 2,006,159원 (+0.31%), 실현 0원
+[23:45:56] 신규 추천 없음 (슬롯 None, 이미 추천함: -)
+[23:45:56] [llm] ANTHROPIC_API_KEY 없음 → 건너뜀
+[23:45:56] [점검] 아시아나항공: 주의 ['외국인 20일 순매도 우위 (-16.4%)']
+[23:45:56] [점검] JYP Ent.: 정상 []
+[23:45:57] KRX 로그인 시도...
+[23:45:57]   로그인 ID: minchaa
+[23:45:59] KRX 로그인 완료.
+[23:45:59]   로그인 시간: 2026-12-30 23:45:59
+[23:45:59]   만료 시간: 2026-12-31 00:45:59
+[23:46:01] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance')
+[23:46:01] [market] 뉴스 한국경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy')
+[23:46:04] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/50200011/')
+[23:46:04] [market] 뉴스 매일경제 실패: HTTPError('403 Client Error: Forbidden for url: https://www.mk.co.kr/rss/30100041/')
+[23:46:09] [market] 키워드 상위: [('두나무', 8), ('상위종목', 8), ('지원', 6), ('규모', 6), ('불허', 5)] · 종목 언급: [('NAVER', 7), ('엘앤에프', 2), ('삼성SDI', 2), ('기업은행', 2), ('카카오', 2)] · 추천: None
+[23:46:09] [market] 지표 9개, 수급 있음, 뉴스 10건 · 외국인 2주 순매수 -2.8조 · 기관 +5.9조 · KOSPI 2주 +2.7% · 원/달러 1,333원(-0.6%) · 美 반도체지수 +2.8% · 美 10년물 5.08%(+0.18%p) · VIX 15.6
+[23:46:10] [prices] 13/13 종목, 120 거래일
+[23:46:10] [성과] 누적 -0.0509, KOSPI 0.0078, 기준일 2026-12-30
