@@ -3109,7 +3109,271 @@
     "3m": null,
     "now": -0.0007
    }
+  },
+  {
+   "week": "2026-W53-thu",
+   "slot": "thu",
+   "signal_date": "2026-12-30",
+   "trade_date": "2026-12-31",
+   "strategy": "theme_flow_slow",
+   "strategy_label": "테마·수급 느린교체(60일선) + 테마 ETF 2개",
+   "mode": "bear",
+   "stopped": [],
+   "kospi_r63": -0.2464,
+   "market_ok": false,
+   "kospi_level": 5177.8,
+   "kospi_ma": 6086.38,
+   "market_ma": 120,
+   "picks": [
+    {
+     "type": "stock",
+     "code": "035900",
+     "name": "JYP Ent.",
+     "rank": 9,
+     "score": 0.552,
+     "action": "HOLD",
+     "exp_week": 0.0021,
+     "shares": 1,
+     "amount": 52800.0,
+     "sector": "오디오물 출판 및 원판 녹음업",
+     "sector_rank": 4,
+     "close": 52800.0,
+     "ret_21": 0.0173,
+     "ret_63": 0.3876,
+     "mom_12_1": -0.2669,
+     "near_high": 0.6813,
+     "tv_ratio": 0.7,
+     "tv_surge": 0.89,
+     "breakout": true,
+     "flow_streak": true,
+     "flow_f": 0.092,
+     "flow_i": 0.0187,
+     "per": 11.0,
+     "pbr": 2.85,
+     "entry": null,
+     "ret": null
+    },
+    {
+     "type": "stock",
+     "code": "004020",
+     "name": "현대제철",
+     "rank": 1,
+     "score": 0.832,
+     "action": "BUY",
+     "exp_week": 0.0017,
+     "shares": 12,
+     "amount": 389400.0,
+     "sector": "1차 철강 제조업",
+     "sector_rank": 1,
+     "close": 32450.0,
+     "ret_21": 0.1821,
+     "ret_63": 0.0763,
+     "mom_12_1": -0.13,
+     "near_high": 0.6978,
+     "tv_ratio": 0.96,
+     "tv_surge": 0.92,
+     "breakout": true,
+     "flow_streak": true,
+     "flow_f": 0.0924,
+     "flow_i": 0.0659,
+     "per": null,
+     "pbr": 0.22,
+     "entry": null,
+     "ret": null
+    },
+    {
+     "type": "etf",
+     "code": "421320",
+     "name": "PLUS 우주항공",
+     "rank": 1,
+     "action": "BUY",
+     "shares": 12,
+     "amount": 377760.0,
+     "close": 31480.0,
+     "ret_21": 0.2352,
+     "ret_63": 0.147,
+     "near_high": 0.9976,
+     "entry": null,
+     "ret": null
+    }
+   ],
+   "sells": [
+    {
+     "code": "020560",
+     "name": "아시아나항공",
+     "type": "stock",
+     "rank": null,
+     "sector": "항공 여객 운송업"
+    }
+   ],
+   "top10": [
+    {
+     "code": "004020",
+     "name": "현대제철",
+     "score": 0.832,
+     "sector": "1차 철강 제조업"
+    },
+    {
+     "code": "022100",
+     "name": "포스코DX",
+     "score": 0.739,
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "code": "028050",
+     "name": "삼성E&A",
+     "score": 0.706,
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "code": "443060",
+     "name": "HD현대마린솔루션",
+     "score": 0.689,
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "code": "000210",
+     "name": "DL",
+     "score": 0.681,
+     "sector": "기초 화학물질 제조업"
+    },
+    {
+     "code": "001430",
+     "name": "세아베스틸지주",
+     "score": 0.618,
+     "sector": "1차 철강 제조업"
+    },
+    {
+     "code": "457190",
+     "name": "이수스페셜티케미컬",
+     "score": 0.588,
+     "sector": "기초 화학물질 제조업"
+    },
+    {
+     "code": "041510",
+     "name": "에스엠",
+     "score": 0.567,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "035900",
+     "name": "JYP Ent.",
+     "score": 0.552,
+     "sector": "오디오물 출판 및 원판 녹음업"
+    },
+    {
+     "code": "051910",
+     "name": "LG화학",
+     "score": 0.529,
+     "sector": "기초 화학물질 제조업"
+    }
+   ],
+   "sectors": [
+    {
+     "sector": "1차 철강 제조업",
+     "rank": 1,
+     "ret_21": 0.15089163237311376,
+     "foreign_flow": 0.068,
+     "tilt": 0,
+     "n": 3
+    },
+    {
+     "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+     "rank": 2,
+     "ret_21": 0.1186260303665474,
+     "foreign_flow": 0.024,
+     "tilt": 0,
+     "n": 4
+    },
+    {
+     "sector": "기초 화학물질 제조업",
+     "rank": 3,
+     "ret_21": 0.16460396039603964,
+     "foreign_flow": 0.003,
+     "tilt": 0,
+     "n": 9
+    },
+    {
+     "sector": "오디오물 출판 및 원판 녹음업",
+     "rank": 4,
+     "ret_21": -0.0010504201680672232,
+     "foreign_flow": 0.084,
+     "tilt": 0,
+     "n": 3
+    },
+    {
+     "sector": "일차전지 및 이차전지 제조업",
+     "rank": 5,
+     "ret_21": 0.09078765358431207,
+     "foreign_flow": 0.025,
+     "tilt": 0,
+     "n": 8
+    },
+    {
+     "sector": "기타 식품 제조업",
+     "rank": 6,
+     "ret_21": 0.05637613802763097,
+     "foreign_flow": 0.045,
+     "tilt": 0,
+     "n": 6
+    },
+    {
+     "sector": "자동차 신품 부품 제조업",
+     "rank": 7,
+     "ret_21": 0.22857142857142865,
+     "foreign_flow": -0.053,
+     "tilt": 0,
+     "n": 5
+    },
+    {
+     "sector": "의약품 제조업",
+     "rank": 8,
+     "ret_21": -0.012403100775193798,
+     "foreign_flow": 0.035,
+     "tilt": 0,
+     "n": 11
+    },
+    {
+     "sector": "자연과학 및 공학 연구개발업",
+     "rank": 9,
+     "ret_21": 0.027360988526037078,
+     "foreign_flow": -0.018,
+     "tilt": 0,
+     "n": 9
+    },
+    {
+     "sector": "기초 의약물질 제조업",
+     "rank": 10,
+     "ret_21": 0.06311658192846314,
+     "foreign_flow": 0.024,
+     "tilt": 0,
+     "n": 8
+    },
+    {
+     "sector": "1차 비철금속 제조업",
+     "rank": 11,
+     "ret_21": 0.16908212560386482,
+     "foreign_flow": -0.01,
+     "tilt": 0,
+     "n": 3
+    },
+    {
+     "sector": "보험업",
+     "rank": 12,
+     "ret_21": 0.0985401459854014,
+     "foreign_flow": 0.018,
+     "tilt": 0,
+     "n": 7
+    }
+   ],
+   "llm_used": false,
+   "equity": 2006159.0,
+   "round_trip": 0.0043,
+   "created_at": "2027-01-01 00:10",
+   "entry_date": null,
+   "avg": null,
+   "kospi": null
   }
  ],
- "updated_at": "2026-12-30 23:45"
+ "updated_at": "2026-12-31 23:57"
 }
